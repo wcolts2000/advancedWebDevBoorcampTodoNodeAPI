@@ -23,6 +23,6 @@
   "homepage": "https://github.com/wcolts2000/advancedWebDevBoorcampTodoNodeAPI#readme",
   "dependencies": {
     "express": "^4.22.3",
-    "mongoose": "^8.9.5"
+    "mongoose": "^9.13.6"
   }
 }
